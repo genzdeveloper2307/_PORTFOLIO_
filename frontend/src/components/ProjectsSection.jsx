@@ -4,7 +4,7 @@ import ProjectCard from "./ProjectCard";
 function ProjectsSection({ projects, loading, onSelectProject }) {
   return (
     <section className="panel active">
-      <SectionHeading title="Portfolio" />
+      <SectionHeading title="Projects" />
 
       {loading ? (
         <div className="glass-card about-note">

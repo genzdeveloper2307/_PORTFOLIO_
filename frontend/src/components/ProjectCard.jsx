@@ -29,7 +29,9 @@ function ProjectCard({ project, index, onViewDetails }) {
 
       <h3>{project.title}</h3>
 
-      <ProjectDescription text={project.description} />
+      <div className="project-desc">
+        <ProjectDescription text={project.description} />
+      </div>
 
       <div className="tag-list">
         {(project.technologies || []).slice(0, 4).map((tech) => (

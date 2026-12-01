@@ -37,7 +37,7 @@ const fallbackProjects = [
       "Node",
       "MongoDB"
     ],
-    github_repo: "",
+    github: "https://github.com/genzdeveloper2307/_PORTFOLIO_.git",
     liveDemo: "https://personal-portfolio-dh6t.onrender.com/",
     image: "",
     featured: true,
@@ -46,16 +46,19 @@ const fallbackProjects = [
   },
   {
     _id: "fallback-2",
-    title: "NO_ARREAR – AI-Powered Semester Exam Preparation Platform",
+    title: "NO_ARREAR ",
     description:
-      "Developed a full-stack MERN application that helps students prepare for semester examinations using AI-powered study assistance.\n"+" Integrated Google Gemini AI to generate important questions and answers from uploaded previous-year question papers and study materials.\n"+" Implemented PDF text extraction, manual question entry, saved question sets, study material management, and secure student authentication.\n"+" Built role-based student and admin dashboards with MongoDB-backed data management. Deployed the application using Render and integrated Brevo for email verification and password recovery.",
+      "Developed a full-stack MERN application that helps students prepare for semester examinations using AI-powered study assistance.\n" + 
+      " Integrated Google Gemini AI to generate important questions and answers from uploaded previous-year question papers and study materials.\n" + 
+      " Implemented PDF text extraction, manual question entry, saved question sets, study material management, and secure student authentication.\n" + 
+      " Built role-based student and admin dashboards with MongoDB-backed data management. Deployed the application using Render and integrated Brevo for email verification and password recovery.",
     category: "Full Stack",
     technologies: [ 
       "React",
       "Node.js",
       "Express.js",
       "MongoDB"],
-    github_repo: "https://github.com/NO-ARREAR2307/NO_ARREAR_source.git",
+    github: "https://github.com/genzdeveloper2307/NO_ARREAR.git",
     liveDemo: "https://no-arrear-frontend.onrender.com/",
     image: "",
     featured: true,
@@ -64,7 +67,7 @@ const fallbackProjects = [
   },
   {
     _id: "fallback-3",
-    title: "AI_WeatherWise",
+    title: "AI WeatherWise",
     description:
       "Integrated a weather API to provide real-time weather updates and forecast information.\n" +
       "Implemented smart city search with autocomplete and typo recognition to help users find locations easily.\n" +
@@ -77,7 +80,7 @@ const fallbackProjects = [
       "Express.js",
       "MongoDB"
     ],
-    github_repo : "https://github.com/genzdeveloper2307/AI_WEATHERWISE.git",
+    github: "https://github.com/genzdeveloper2307/AI_WEATHERWISE.git",
     liveDemo: "https://ai-weatherwise-front.onrender.com",
     image: "",
     featured: true,
