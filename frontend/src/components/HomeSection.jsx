@@ -21,7 +21,7 @@ function HomeSection({ typedText, projectCount, onNavigate }) {
 
         <div className="button-row">
           <a
-            href="frontend\public\AKASH P.pdf"
+            href="/AKASH.P-resume.pdf"
             className="primary-button"
             target="_blank"
             rel="noopener noreferrer"
